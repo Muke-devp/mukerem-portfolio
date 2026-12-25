@@ -1,16 +1,30 @@
-# React + Vite
+# Mukerem (Mukee) — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal full-stack developer portfolio built with **React**, **Vite**, **Tailwind CSS (`@tailwindcss/vite`)**, and **Formspree**, hosted statically on **Vercel**. Designed for remote and local junior full-stack developer applications.
 
-Currently, two official plugins are available:
+## Featured Projects & Case Studies
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Amazon Clone (Full-Stack E-Commerce)**
+  - Live Demo: https://amazon-clone-rho-sooty.vercel.app
+  - Stack: React, Vite, Tailwind CSS, Node.js, Express, MySQL / TiDB Cloud
+  - Highlights: Authentication, product filtering, cart state, API base URL normalization, and SPA fallback routing.
 
-## React Compiler
+- **Inventory Master (B2B Warehouse & Stock Management)**
+  - Stack: React, Vite, Tailwind CSS, Node.js, Express, MySQL Transactions
+  - Highlights: Atomic SQL transaction boundaries (`BEGIN`, `COMMIT`, `ROLLBACK`) to protect stock mutations and centralized Axios configuration.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Early Static Portfolio (Archive)**
+  - Stack: HTML5, CSS3, Bootstrap
+  - Notes: Archived foundational milestone prior to full-stack deployments.
 
-## Expanding the ESLint configuration
+## Architecture & Scope
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend & Hosting:** Static React + Vite bundle deployed on Vercel with `vercel.json` SPA rewrite rules to prevent `404` errors on direct route reloads.
+- **Contact Handling:** External Formspree endpoint configured via `VITE_FORM_ENDPOINT` (no backend cold starts for inquiry delivery).
+- **Engineering Notes:** Interactive case study modal (`Esc` to close), engineering notes on SQL transactions and debugging, and one-click email copy (`mukeremnesru01@gmail.com`).
+
+## Local Setup
+
+```bash
+npm install
+```
